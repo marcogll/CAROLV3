@@ -17,6 +17,9 @@
 
 <h1 align="center">CAROL — Assessment System</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Technical skills evaluation platform for injection molding manufacturing companies with automated scoring and PDF reporting.
 </p>
